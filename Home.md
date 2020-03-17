@@ -5,3 +5,7 @@ Welcome to the isaac_sdk_20191213 wiki!
 ```
 bazel build //packages/sight/samples:sight_image_test
 ```
+* simple webcam
+```
+bazel run //apps/samples/v4l2_camera
+```
